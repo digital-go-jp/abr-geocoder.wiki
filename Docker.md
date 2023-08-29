@@ -9,5 +9,6 @@ RUN apt-get update && apt-get install -y \
   && rm -rf /var/lib/apt/lists/*
 RUN sed -i -E 's/# (ja_JP.UTF-8)/\1/' /etc/locale.gen \
   && locale-gen
+RUN yarn global add digital-go-jp/abr-geocoder
 ENV LANG ja_JP.UTF-8
 ```

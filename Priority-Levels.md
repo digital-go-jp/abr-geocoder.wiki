@@ -7,3 +7,4 @@
 - P3
   - ユーザ側の入力が不完全なことによるマッチングレベルの不備
   - 改善
+  - 例：https://github.com/digital-go-jp/abr-geocoder/issues/38

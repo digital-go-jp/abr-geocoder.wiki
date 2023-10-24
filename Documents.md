@@ -1,3 +1,5 @@
+- アドレス・ベース・レジストリ｜デジタル庁
+  - https://www.digital.go.jp/policies/base_registry_address
 - レジカタAPI仕様書
   - https://catalog.registries.digital.go.jp/rc/manual#api-package_show
 - 全アドレスデータ

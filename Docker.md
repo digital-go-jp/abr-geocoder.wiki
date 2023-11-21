@@ -22,5 +22,5 @@ RUN npm i -g @digital-go-jp/abr-geocoder
 ```
 
 ```
-kongo.local% docker run --rm -v ${HOME}/ba000001:/root/.abr-geocoder -v $(pwd):/data abrg /bin/bash -c 'abrg -f csv /data/input.csv /data/output.csv'
+% docker run --rm -v ${HOME}/ba000001:/root/.abr-geocoder -v $(pwd):/data abrg /bin/bash -c 'abrg -f csv /data/input.csv /data/output.csv'
 ```

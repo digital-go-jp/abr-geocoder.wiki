@@ -7,3 +7,6 @@
 ```
 $> cut -d "," -f 1 experimental/addresses.csv
 ```
+
+- https://github.com/t-sagara/Japanese-Address-testdata/blob/main/simple.csv
+  - 78件

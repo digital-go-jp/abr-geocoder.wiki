@@ -11,7 +11,7 @@
   - [20220422_policies_base_registry_manual_01.pdf](https://github.com/digital-go-jp/abr-geocoder/files/13662933/20220422_policies_base_registry_manual_01.pdf)
 
 
-- アドレス・ベース・レジストリ データ項目定義書 第１版　2022-04-18												 
+- アドレス・ベース・レジストリ データ項目定義書 第１版　2022-04-18
   - [20220422_policies_base_registry_format_02.xlsx](https://github.com/digital-go-jp/abr-geocoder/files/13662973/20220422_policies_base_registry_format_02.xlsx)
 
 

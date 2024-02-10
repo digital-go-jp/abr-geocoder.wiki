@@ -15,6 +15,10 @@ RUN npm i -g @digital-go-jp/abr-geocoder
 ```
 
 ```
+% docker run -it abrg /bin/bash 
+```
+
+```
 % docker run --rm -v ${HOME}/ba000001:/root/.abr-geocoder abrg /bin/bash -c 'echo "東京都千代田区紀尾井町1-3"|abrg -'  
 [{"query":{"input":"東京都千代田区紀尾井町1-3"},"result":{"prefecture":"東京都","match_level":8,"city":"千代田区","town":"紀尾井町","town_id":"0056000","lg_code":"131016","other":"","lat":35.679107172,"lon":139.736394597,"block":"1","block_id":"001","addr1":"3","addr1_id":"003","addr2":"","addr2_id":""}}]
 % docker run --rm -v ${HOME}/ba000001:/root/.abr-geocoder abrg /bin/bash -c 'echo "東京都千代田区?尾 井町1-3"|abrg - --fuzzy ?' 

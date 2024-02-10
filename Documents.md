@@ -7,18 +7,18 @@
 
 ---
 
+### データ解説書
+
 - アドレス・ベース・レジストリ データ解説書 <2022 年 4 月 試験公開版> 2022年4月18日
   - [20220422_policies_base_registry_manual_01.pdf](https://github.com/digital-go-jp/abr-geocoder/files/13662933/20220422_policies_base_registry_manual_01.pdf)
 
+### データ項目定義書
 
 - アドレス・ベース・レジストリ データ項目定義書 第１版　2022-04-18
   - [20220422_policies_base_registry_format_02.xlsx](https://github.com/digital-go-jp/abr-geocoder/files/13662973/20220422_policies_base_registry_format_02.xlsx)
 
-
-
-
-
-
+- [データフォーマット（仕様確定版）【2024年3月末公開予定データの仕様】（Excel／98KB）]
+  - [20240115_policies_base_registry_format_01.xlsx](https://github.com/digital-go-jp/abr-geocoder/files/14227752/20240115_policies_base_registry_format_01.xlsx)
 
 
 

@@ -8,3 +8,13 @@
   - ユーザ側の入力が不完全なことによるマッチングレベルの不備
   - 改善
   - 例：https://github.com/digital-go-jp/abr-geocoder/issues/38
+
+---
+- ユーザの入力が完全である
+- ユーザの入力が完全でない
+  - 旧字、異体字、外字
+    - https://www.soumu.go.jp/main_content/000164372.pdf
+  - 表記揺れ
+    - `霞が関`、`霞ヶ関`
+    - `一丁目`、`1丁目`
+    - 半角、全角

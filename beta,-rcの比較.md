@@ -1,3 +1,16 @@
+# 検証A
+
+description | beta level | rc level | beta件数 | beta割合 | rc件数 | rc割合
+-- | -- | -- | -- | -- | -- | --
+全く判定できなかった | 0 | unknown | 0 | 0.00% | 0 | 0.00%
+都道府県レベルまで判別できた | 1 | prefecture | 0 | 0.00% | 0 | 0.00%
+市区町村まで判別できた | 2 | city | 87 | 1.38% | 58 | 0.92%
+大字・町まで判別できた | 3 | machiaza | 8 | 0.13% | 1 | 0.02%
+小字・丁目まで判別できた | 4 | machiaza_detail | 573 | 9.08% | 499 | 7.91%
+住居表示の街区まで判別ができた | 7 | residential_block | 219 | 3.47% | 61 | 0.97%
+住居表示の街区符号・住居番号まで判別ができた | 8 | residential_detail | 4,770 | 75.61% | 3516 | 55.73%
+地番まで判別ができた | 10 | parcel | 652 | 10.33% | 2174 | 34.46%
+
 # 検証B-①
 
 description | beta level | rc level | beta件数 | beta割合 | rc件数 | rc割合
@@ -13,7 +26,7 @@ description | beta level | rc level | beta件数 | beta割合 | rc件数 | rc割
 
 # 検証B-②
 
-アドレスBR description | beta level | rc level | beta件数 | beta割合 | rc件数 | rc割合
+description | beta level | rc level | beta件数 | beta割合 | rc件数 | rc割合
 -- | -- | -- | -- | -- | -- | --
 全く判定できなかった | 0 | unknown | 0 | 0.00% | 0 | 0.00%
 都道府県レベルまで判別できた | 1 | prefecture | 0 | 0.00% | 0 | 0.00%
@@ -27,7 +40,7 @@ description | beta level | rc level | beta件数 | beta割合 | rc件数 | rc割
 
 # 検証B-③
 
-アドレスBR description | beta level | rc level | beta件数 | beta割合 | rc件数 | rc割合
+description | beta level | rc level | beta件数 | beta割合 | rc件数 | rc割合
 -- | -- | -- | -- | -- | -- | --
 全く判定できなかった | 0 | unknown | 0 | 0.00% | 0 | 0.00%
 都道府県レベルまで判別できた | 1 | prefecture | 0 | 0.00% | 0 | 0.00%

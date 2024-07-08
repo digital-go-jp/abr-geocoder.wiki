@@ -1,3 +1,5 @@
+# 検証B-①
+
 description | beta level | rc level | beta件数 | beta割合 | rc件数 | rc割合
 -- | -- | -- | -- | -- | -- | --
 全く判定できなかった | 0 | unknown | 0 | 0.00% | 0 | 0.00%

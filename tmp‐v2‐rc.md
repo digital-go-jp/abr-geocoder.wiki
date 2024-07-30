@@ -30,7 +30,6 @@ $ abrg download -c 130001
 $ abrg download -c 222038 222062
 ```
 
-[インデックス](../README.md) > `abrg`
 
 # `abrg` コマンド
 
@@ -321,7 +320,6 @@ input,score,output,other,match_level,lg_code,pref,county,city,ward,machiaza_id,o
   | parcel       | `地番`データのみを用いる               |
 
 
-[インデックス](../README.md) > `出力結果について`
 
 # マッチングレベル
 

@@ -327,7 +327,7 @@ input,score,output,other,match_level,lg_code,pref,county,city,ward,machiaza_id,o
 
 # マッチングレベル
 
-ジオコーディング結果の精度を表します。(TODO: あとでたぶん変更する)
+ジオコーディング結果の精度を表します。
 
 | level               | description                               |
 |---------------------|-------------------------------------------|

@@ -30,5 +30,5 @@ WHERE
 
 - 小字ユニーク抽出
 ```
-SELECT DISTINCT koaza FROM town WHERE city_key="3819206177" ORDER BY koaza
+SELECT DISTINCT koaza FROM town WHERE city_key="3819206177" AND koaza <> '' ORDER BY koaza
 ```

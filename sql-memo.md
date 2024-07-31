@@ -27,3 +27,8 @@ FROM (
 WHERE 
   row_num = 1;
 ```
+
+- 小字ユニーク抽出
+```
+SELECT DISTINCT koaza FROM town WHERE city_key="3819206177" ORDER BY koaza
+```

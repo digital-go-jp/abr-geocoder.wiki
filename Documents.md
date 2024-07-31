@@ -20,21 +20,10 @@
 - データフォーマット（仕様確定版）【2024年3月末公開予定データの仕様】（Excel／98KB）2024-01-15
   - [20240115_policies_base_registry_format_01.xlsx](https://github.com/digital-go-jp/abr-geocoder/files/14227752/20240115_policies_base_registry_format_01.xlsx)
 
+--- 
+参照元データ
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [基礎番号が街区縁上にない事例 ｜ 国土地理院(https://www.gsi.go.jp/kihonjohochousa/hyojirei.html)](https://www.gsi.go.jp/kihonjohochousa/hyojirei.html)
 
 
 

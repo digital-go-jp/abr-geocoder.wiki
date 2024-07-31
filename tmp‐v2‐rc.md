@@ -362,7 +362,7 @@ input,score,output,other,match_level,lg_code,pref,county,city,ward,machiaza_id,o
   },
   {
     "query": {
-      "input": "東京都千代田区紀尾井町1丁目3番地" // 紀尾井町には「丁目」がないので「1丁目」は正しくない
+      "input": "東京都千代田区紀尾井町1丁目3" // 紀尾井町には「丁目」がないので「1丁目」は正しくない
     },
     "result": {
       "output": "東京都千代田区紀尾井町1-3",  // 正規化された結果
@@ -372,7 +372,7 @@ input,score,output,other,match_level,lg_code,pref,county,city,ward,machiaza_id,o
   },
   {
     "query": {
-      "input": "東京都千代田区紀尾井町1番地3号"  // 正しい住所表記
+      "input": "東京都千代田区紀尾井町1番3号"  // 正しい住所表記
     },
     "result": {
       "output": "東京都千代田区紀尾井町1-3",

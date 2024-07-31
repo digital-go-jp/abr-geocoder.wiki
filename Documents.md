@@ -23,6 +23,8 @@
 --- 
 参照元データ
 
+- [位置参照情報とは(https://nlftp.mlit.go.jp/isj/index.html)](https://nlftp.mlit.go.jp/isj/index.html)
+
 - [基礎番号が街区縁上にない事例 ｜ 国土地理院(https://www.gsi.go.jp/kihonjohochousa/hyojirei.html)](https://www.gsi.go.jp/kihonjohochousa/hyojirei.html)
 
 - [地名情報で取り扱う漢字の仕様を変更しました。 ｜ 国土地理院(https://www.gsi.go.jp/kihonjohochousa/kihonjohochousa41218.html)](https://www.gsi.go.jp/kihonjohochousa/kihonjohochousa41218.html)

@@ -28,3 +28,17 @@ RUN npm i -g @digital-go-jp/abr-geocoder
 ```
 % docker run --rm -v ${HOME}/ba000001:/root/.abr-geocoder -v $(pwd):/data abrg /bin/bash -c 'abrg -f csv /data/input.csv /data/output.csv'
 ```
+
+```
+// For format details, see https://aka.ms/devcontainer.json. For config options, see the
+// README at: https://github.com/devcontainers/templates/tree/main/src/typescript-node
+{
+  "name": "abrg-dev",
+  "dockerFile": "Dockerfile",
+  "mounts": [
+    //"source=${localEnv:HOME}/ba000001.sqlite,target=/root/.abr-geocoder/ba000001.sqlite,type=bind", //mac
+    "source=${localEnv:USERPROFILE}/abr-geocoder,target=/root/.abr-geocoder,type=bind", //windows
+    "target=${containerWorkspaceFolder}/node_modules,type=volume"
+  ]
+}
+```

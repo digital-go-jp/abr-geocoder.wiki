@@ -52,3 +52,15 @@ description | beta level | rc level | beta件数 | beta割合 | rc件数 | rc割
 地番まで判別ができた | 10 | parcel | 346 | 45.59% | 383 | 50.46%
 
 
+# 検証B-Summury
+アドレスBR description | beta level | rc level | beta件数 | beta割合 | rc件数 | rc割合
+-- | -- | -- | -- | -- | -- | --
+全く判定できなかった | 0 | unknown | 0 | 0.00% | 0 | 0.00%
+都道府県レベルまで判別できた | 1 | prefecture | 0 | 0.00% | 0 | 0.00%
+市区町村まで判別できた | 2 | city | 59 | 2.72% | 20 | 0.92%
+大字・町まで判別できた | 3 | machiaza | 6 | 0.28% | 0 | 0.00%
+小字・丁目まで判別できた | 4 | machiaza_detail | 646 | 29.74% | 639 | 29.42%
+住居表示の街区まで判別ができた | 7 | residential_block | 267 | 12.29% | 161 | 7.41%
+住居表示の街区符号・住居番号まで判別ができた | 8 | residential_detail | 251 | 11.56% | 231 | 10.64%
+地番まで判別ができた | 10 | parcel | 943 | 43.42% | 1121 | 51.61%
+

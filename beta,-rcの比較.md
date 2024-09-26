@@ -11,7 +11,11 @@ description | beta level | rc level | beta件数 | beta割合 | rc件数 | rc割
 住居表示の街区符号・住居番号まで判別ができた | 8 | residential_detail | 4,770 | 75.61% | 3516 | 55.73%
 地番まで判別ができた | 10 | parcel | 652 | 10.33% | 2174 | 34.46%
 
-# 検証B-①
+# 検証B
+対象データ：
+住所が特徴的な下記の自治体を選定し、①国土地理院②内閣官房③自治体がそれぞれ公開している避難所のオープンデータを対象とした。
+北海道空知郡上砂川町、北海道美唄市、長野県長野市、長野県須坂市、京都府福知山市、大分県大分市、大分県別府市
+## 検証B-①
 
 description | beta level | rc level | beta件数 | beta割合 | rc件数 | rc割合
 -- | -- | -- | -- | -- | -- | --
@@ -24,7 +28,7 @@ description | beta level | rc level | beta件数 | beta割合 | rc件数 | rc割
 住居表示の街区符号・住居番号まで判別ができた | 8 | residential_detail | 65 | 9.54% | 63 | 9.25%
 地番まで判別ができた | 10 | parcel | 333 | 48.90% | 368 | 54.04%
 
-# 検証B-②
+## 検証B-②
 
 description | beta level | rc level | beta件数 | beta割合 | rc件数 | rc割合
 -- | -- | -- | -- | -- | -- | --
@@ -38,7 +42,7 @@ description | beta level | rc level | beta件数 | beta割合 | rc件数 | rc割
 地番まで判別ができた | 10 | parcel | 264 | 36.07% | 370 | 50.55%
 
 
-# 検証B-③
+## 検証B-③
 
 description | beta level | rc level | beta件数 | beta割合 | rc件数 | rc割合
 -- | -- | -- | -- | -- | -- | --
@@ -52,7 +56,7 @@ description | beta level | rc level | beta件数 | beta割合 | rc件数 | rc割
 地番まで判別ができた | 10 | parcel | 346 | 45.59% | 383 | 50.46%
 
 
-# 検証B-Summury
+## 検証B-Summury
 アドレスBR description | beta level | rc level | beta件数 | beta割合 | rc件数 | rc割合
 -- | -- | -- | -- | -- | -- | --
 全く判定できなかった | 0 | unknown | 0 | 0.00% | 0 | 0.00%

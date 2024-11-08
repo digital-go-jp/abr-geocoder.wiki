@@ -32,3 +32,31 @@ WHERE
 ```
 SELECT DISTINCT koaza FROM town WHERE city_key="3819206177" AND koaza <> '' ORDER BY koaza
 ```
+
+- rsdt全件
+```
+SELECT DISTINCT
+    city.pref,
+    city.city,
+    city.ward,
+    rsdtdsp_rsdt.oaza_cho,
+    rsdtdsp_rsdt.chome,
+    rsdtdsp_rsdt.koaza,
+    rsdtdsp_rsdt.blk_num,
+    CASE 
+        WHEN rsdtdsp_rsdt.rsdt_num IS NOT NULL AND rsdtdsp_rsdt.rsdt_num <> '' 
+        THEN '-' || rsdtdsp_rsdt.rsdt_num
+        ELSE rsdtdsp_rsdt.rsdt_num
+    END AS rsdt_num,
+    CASE 
+        WHEN rsdtdsp_rsdt.rsdt_num2 IS NOT NULL AND rsdtdsp_rsdt.rsdt_num2 <> '' 
+        THEN '-' || rsdtdsp_rsdt.rsdt_num2
+        ELSE rsdtdsp_rsdt.rsdt_num2
+    END AS rsdt_num2
+FROM 
+    rsdtdsp_rsdt
+JOIN 
+    city
+ON 
+    rsdtdsp_rsdt.lg_code = city.lg_code;
+```

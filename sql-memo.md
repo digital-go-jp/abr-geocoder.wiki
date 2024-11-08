@@ -62,3 +62,34 @@ JOIN
 ON 
     rsdtdsp_rsdt.lg_code = city.lg_code;
 ```
+
+- 地番全件
+  - 結果: 202881884 行が 744804ms で返されました
+
+```
+SELECT DISTINCT
+    city.pref,
+    city.city,
+    city.ward,
+    parcel.oaza_cho,
+    parcel.chome,
+    parcel.koaza,
+    parcel.prc_num1,
+    CASE 
+        WHEN parcel.prc_num2 IS NOT NULL AND parcel.prc_num2 <> '' 
+        THEN '-' || parcel.prc_num2
+        ELSE parcel.prc_num2
+    END AS prc_num2,
+    CASE 
+        WHEN parcel.prc_num3 IS NOT NULL AND parcel.prc_num3 <> '' 
+        THEN '-' || parcel.prc_num3
+        ELSE parcel.prc_num3
+    END AS prc_num3
+FROM 
+    parcel
+JOIN 
+    city
+ON 
+    parcel.lg_code = city.lg_code;
+
+```

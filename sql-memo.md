@@ -34,6 +34,8 @@ SELECT DISTINCT koaza FROM town WHERE city_key="3819206177" AND koaza <> '' ORDE
 ```
 
 - rsdt全件
+  - 結果: 22501162 行が 36265ms で返されました
+
 ```
 SELECT DISTINCT
     city.pref,

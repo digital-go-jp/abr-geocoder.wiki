@@ -93,3 +93,21 @@ ON
     parcel.lg_code = city.lg_code;
 
 ```
+
+- pref, county, city, ward, oaza_cho, chome, koazaを結合
+```
+SELECT 
+    p.pref || 
+    COALESCE(c.county, '') ||
+    c.city ||
+    COALESCE(c.ward, '') ||
+    COALESCE(t.oaza_cho, '') ||
+    COALESCE(t.chome, '') ||
+    COALESCE(t.koaza, '') || 
+    ' /*' || p.pref_key || ',' || c.city_key || ',' || t.town_key || '*/' 
+    AS full_address
+FROM town t
+JOIN city c ON t.city_key = c.city_key
+JOIN pref p ON c.pref_key = p.pref_key
+ORDER BY c.lg_code, t.machiaza_id;
+```

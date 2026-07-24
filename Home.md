@@ -1,4 +1,5 @@
 # ABRジオコーダーとは
+
 入力した住所文字列とデジタル庁が整備する [アドレス・ベース・レジストリ](https://www.digital.go.jp/policies/base_registry_address)（ABR: Address Base Registry）を突合し、正規化された住所文字列・町字 ID ・緯度経度等を出力するジオコーダーです。
   - ABRの住所表記、階層に合わせて正規化
   - 住居表示・地番に対応
@@ -22,6 +23,7 @@ sequenceDiagram
 ```
 
 ## ユースケース
+
 - 住所文字列を含む何らかの一覧データを、他のデータとの紐付けや住所文字列の正規化をしたい場合に、機械による自動処理ができる部分を増やす。
 - 位置情報に関するオープンデータのうち座標情報が付与されていないデータや、新規で公開する位置情報に関するオープンデータの整備を支援する。
 - 地図閲覧機能を有するサービスを開発する際に、住所文字列による地図上の参照や検索機能の開発を支援する。
@@ -32,35 +34,35 @@ sequenceDiagram
 
 - ABRジオコーダーは、以下の項目を出力します。
 
-| 出力項目            | 説明                                                                                              |
-| :------------------ | :------------------------------------------------------------------------------------------------ |
-| `matched_address`   | 出力住所文字列                                                                                    |
-| `unmatched_address` | マッチングできなかった文字列                                                                      |
-| `score`             | 入力住所と`matched_address`の類似度                                                               |
-| `match_level`       | `matched_address`のマッチングレベル                                                              |
-| `coordinates_level` | 代表点のレベル                                                                                    |
-| `lg_code`           | 全国地方公共団体コード                                                                            |
-| `machiaza_id`       | 町字 ID                                                                                            |
-| `rsdt_addr_flg`     | 住居表示フラグ                                                                                    |
-| `blk_id`            | 街区 ID                                                                                            |
-| `rsdt_id`           | 住居 ID                                                                                            |
-| `rsdt2_id`          | 住居 2ID                                                                                           |
-| `prc_id`            | 地番 ID                                                                                            |
-| `pref`              | 都道府県                                                                                          |
-| `county`            | 郡                                                                                                |
-| `city`              | 市町村                                                                                            |
-| `ward`              | 政令市区                                                                                          |
-| `kyoto_st`          | 京都通り名                                                                                        |
-| `oaza_cho`          | 大字・町                                                                                          |
-| `chome`             | 丁目                                                                                              |
-| `koaza`             | 小字                                                                                              |
-| `machiaza_dist`     | 同一町字識別情報                                                                                  |
-| `blk_num`           | 街区符号                                                                                          |
-| `rsdt_num`          | 住居番号                                                                                          |
-| `rsdt_num2`         | 住居番号 2                                                                                        |
-| `prc_num1`          | 地番 1                                                                                            |
-| `prc_num2`          | 地番 2                                                                                            |
-| `prc_num3`          | 地番 3                                                                                            |
+| 出力項目                | 説明                         |
+| :------------------ | :------------------------- |
+| `matched_address`   | 出力住所文字列                    |
+| `unmatched_address` | マッチングできなかった文字列             |
+| `score`             | 入力住所と`matched_address`の類似度 |
+| `match_level`       | `matched_address`のマッチングレベル |
+| `coordinates_level` | 代表点のレベル                    |
+| `lg_code`           | 全国地方公共団体コード                |
+| `machiaza_id`       | 町字 ID                      |
+| `rsdt_addr_flg`     | 住居表示フラグ                    |
+| `blk_id`            | 街区 ID                      |
+| `rsdt_id`           | 住居 ID                      |
+| `rsdt2_id`          | 住居 2ID                     |
+| `prc_id`            | 地番 ID                      |
+| `pref`              | 都道府県                       |
+| `county`            | 郡                          |
+| `city`              | 市町村                        |
+| `ward`              | 政令市区                       |
+| `kyoto_st`          | 京都通り名                      |
+| `oaza_cho`          | 大字・町                       |
+| `chome`             | 丁目                         |
+| `koaza`             | 小字                         |
+| `machiaza_dist`     | 同一町字識別情報                   |
+| `blk_num`           | 街区符号                       |
+| `rsdt_num`          | 住居番号                       |
+| `rsdt_num2`         | 住居番号 2                     |
+| `prc_num1`          | 地番 1                       |
+| `prc_num2`          | 地番 2                       |
+| `prc_num3`          | 地番 3                       |
 
 ## マッチングレベル
 
@@ -133,15 +135,17 @@ block-beta
   r1 --- bld
   g1 --- bld
 
-  classDef lbl fill:none,stroke:none,color:#4a76c4
+  classDef lbl fill:none,stroke:none
   class lpref,lcity,lmz,lmzd,lrb,lrd,lpc lbl
 ```
 
 ## 正規化仕様
-- 正規化の仕様は[ 正規化仕様と対応事例 ](正規化仕様と対応事例)を参照してください。
+
+- 正規化の仕様は[正規化仕様と対応事例](正規化仕様と対応事例)を参照してください。
 
 ## API仕様
-- APIの仕様は[ OpenAPI 定義 ](https://github.com/digital-go-jp/abr-geocoder/blob/main/abrg/openapi/openapi.yml)を参照してください。
+
+- APIの仕様は[OpenAPI 定義](https://github.com/digital-go-jp/abr-geocoder/blob/main/abrg/openapi/openapi.yml)を参照してください。
 
 # ABRジオコーダーロードマップ
 
@@ -155,17 +159,21 @@ block-beta
 |         **廃止されたアドレス**         |  -  |  -  |     -      |
 
 ## V1（2023年6月）
+
 - ABRの町字、住居表示（街区符号・住居番号）に対応した、正規化住所文字列、町字ID、座標を出力
 - CLIのOSS公開
 
 ## V2（2024年7月）
+
 - ABRの地番マスターのジオコーディングに対応
 - API, Web Client のOSS公開
 
 ## v2.1（2024年11月）
+
 - 京都の通り名に対応
 
 ## V3
-- 逆ジオコーディング（緯度経度からアドレス）に試験的に対応
+
 - Go による実装に刷新
 - ABR データ管理 CLI（`abrdb`）とジオコーダー（`abrg`）を分離
+- 逆ジオコーディング（緯度経度からアドレス）に試験的に対応

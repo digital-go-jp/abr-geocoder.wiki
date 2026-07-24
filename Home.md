@@ -7,16 +7,18 @@
 
 ```mermaid
 sequenceDiagram
-  participant IN as 入力データ<br/>（住所文字列あり・緯度経度なし）
+  participant D as データ
   participant G as ABRジオコーダー
   participant DB as アドレス・ベース・レジストリ
 
-  IN->>G: 住所文字列<br/>「東京都千代田区紀尾井町1-3」
+  Note over D: 住所文字列あり・緯度経度なし
+  D->>G: 住所文字列<br/>「東京都千代田区紀尾井町1-3」
   Note over G: 住所階層分割・ゆらぎ置換
   G->>DB: 突合
   DB-->>G: 町字ID・代表点緯度経度・正規化住所文字列
-  Note over IN,G: 緯度経度・町字ID・正規化住所文字列・マッチングレベルを付与
-  G-->>IN: 緯度経度ありIDありデータ<br/>lg_code:131016 / machiaza_id:0056000<br/>match_level:rsdtdsp_rsdt / 経度:139.736389 / 緯度:35.679108
+  Note over G: 緯度経度・町字ID・正規化住所文字列・マッチングレベルを付与
+  G-->>D: lg_code:131016 / machiaza_id:0056000<br/>match_level:rsdtdsp_rsdt / 経度:139.736389 / 緯度:35.679108
+  Note over D: 緯度経度あり・IDあり
 ```
 
 ## ユースケース

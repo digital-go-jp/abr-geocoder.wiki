@@ -12,13 +12,13 @@ sequenceDiagram
   participant DB as アドレス・ベース・レジストリ
 
   Note over D: 住所文字列あり・緯度経度なし
-  D->>G: 住所文字列<br/>「東京都千代田区紀尾井町1-3」
-  Note over G: 住所階層分割・ゆらぎ置換
-  G->>DB: 突合
-  DB-->>G: 町字ID・代表点緯度経度・正規化住所文字列
-  Note over G: 緯度経度・町字ID・正規化住所文字列・マッチングレベルを付与
-  G-->>D: lg_code:131016 / machiaza_id:0056000<br/>match_level:rsdtdsp_rsdt / 経度:139.736389 / 緯度:35.679108
-  Note over D: 緯度経度あり・IDあり
+  D->>G: 住所文字列<br/>「東京都千代田区紀尾井町１番３号」
+  Note over G: 住所正規化・表記ゆらぎを置換
+  G->>DB: 正規化した住所要素で突合
+  DB-->>G: 町字ID・代表点緯度経度・住所の正規表記
+  Note over G: 正規化住所文字列を組み立て・マッチングレベル・緯度経度を付与
+  G-->>D: 正規化住所「東京都千代田区紀尾井町1-3」<br/>lg_code:131016 / machiaza_id:0056000<br/>match_level:rsdtdsp_rsdt<br/>経度:139.736389 / 緯度:35.679108
+  Note over D: 正規化住所・緯度経度・IDあり
 ```
 
 ## ユースケース

@@ -84,60 +84,67 @@ sequenceDiagram
 
 ```mermaid
 block-beta
-  columns 8
-  block:bpref:8
-    columns 8
-    lpref["pref"] space:2 p1["都道府県"]:4 space
+  columns 12
+  block:bpref:12
+    columns 12
+    lpref["pref"]:2 space:2 p1["都道府県"]:4 space:4
   end
-  block:bcity:8
-    columns 8
-    lcity["city"] space:5 c0["郡"]:2
-    space c1["政令市区"] space c2["市"] space c3["町村"]:2 space
+  block:bcity:12
+    columns 12
+    lcity["city"]:2 c0["郡"]:2 space c1["市区町村"]:3 space c2["政令市区"]:2 space
   end
-  block:bmz:8
-    columns 8
-    lmz["machiaza"] space:2 m1["町字（町・大字）"]:3 space:2
+  block:bmz:12
+    columns 12
+    lmz["machiaza"]:2 space:2 m1["大字・町"]:4 space:4
   end
-  block:bmzd:8
-    columns 8
-    lmzd["machiaza_detail"] space d1["丁目"]:2 space:2 d2["小字"]:2
+  block:bmzd:12
+    columns 12
+    lmzd["machiaza_detail"]:2 space d1["丁目"]:3 space:2 d2["小字"]:3 space
   end
-  block:brb:4
-    columns 4
-    lrb["rsdtdsp_blk"] b1["街区符号"]:2 space
+  block:brb:6
+    columns 6
+    lrb["rsdtdsp_blk"]:2 b1["街区符号"]:2 space:2
   end
-  block:bpc:4
-    columns 4
-    space g1["地番"]:2 lpc["parcel"]
+  block:bpc:6
+    columns 6
+    space:2 g1["地番"]:2 lpc["parcel"]:2
   end
-  block:brd:4
-    columns 4
-    lrd["rsdtdsp_rsdt"] r1["住居番号"]:2 space
+  block:brd:6
+    columns 6
+    lrd["rsdtdsp_rsdt"]:2 r1["住居番号"]:2 space:2
   end
-  space:4
-  space:3 bld["建物名等（方書）"]:2 space:3
+  space:6
+  space:4 bld["建物名等（方書）"]:4 space:4
 
-  p1 --- c0
-  p1 --- c1
-  p1 --- c2
-  p1 --- c3
-  c0 --- c3
-  c1 --- m1
-  c2 --- m1
-  c3 --- m1
-  m1 --- d1
-  m1 --- d2
-  m1 --- g1
-  d1 --- b1
-  d1 --- g1
-  d2 --- g1
-  b1 --- r1
-  r1 --- bld
-  g1 --- bld
+  p1 --> c0
+  p1 --> c1
+  c0 --> c1
+  c1 --> c2
+  c1 --> m1
+  c2 --> m1
+  c1 --> d2
+  c2 --> d2
+  c1 --> g1
+  m1 --> d1
+  m1 --> d2
+  m1 --> b1
+  m1 --> g1
+  d1 --> b1
+  d1 --> g1
+  d2 --> b1
+  d2 --> g1
+  b1 --> r1
+  r1 --> bld
+  g1 --> bld
 
   classDef lbl fill:none,stroke:none
   class lpref,lcity,lmz,lmzd,lrb,lrd,lpc lbl
 ```
+
+- 矢印は照合が進む順序を表します。入力がそこで尽きた状態が、その住所の `match_level` になります。
+- 大字・町を持たない市区町村や、大字・町のない小字があるため、`machiaza` を経ずに `machiaza_detail` や `parcel` に至る住所があります。
+- 街区符号だけがあり住居番号を持たない町字では、`rsdtdsp_blk` が最も詳細なレベルになります。
+- 建物名等（方書）はABRの照合対象ではなく、`unmatched_address` に残ります。
 
 ## 正規化仕様
 

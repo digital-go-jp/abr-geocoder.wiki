@@ -88,15 +88,14 @@ flowchart LR
     p1["都道府県"]
   end
   subgraph lcity["city"]
-    direction TB
     c0["郡"] --> c1["市区町村"] --> c2["政令市区"]
   end
   subgraph lmz["machiaza"]
     m1["大字・町"]
   end
   subgraph lmzd["machiaza_detail"]
-    direction TB
-    d1["丁目"] ~~~ d2["小字"]
+    d1["丁目"]
+    d2["小字"]
   end
   subgraph lblk["rsdtdsp_blk"]
     b1["街区符号"]

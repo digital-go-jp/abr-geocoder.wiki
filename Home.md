@@ -83,67 +83,60 @@ sequenceDiagram
 - 住所階層とマッチングレベルの対応は以下の通りです。
 
 ```mermaid
-block-beta
-  columns 12
-  block:bpref:12
-    columns 12
-    lpref["pref"]:2 space:2 p1["都道府県"]:4 space:4
+flowchart LR
+  subgraph lpref["pref"]
+    p1["都道府県"]
   end
-  block:bcity:12
-    columns 12
-    lcity["city"]:2 c0["郡"]:2 space c1["市区町村"]:3 space c2["政令市区"]:2 space
+  subgraph lcity["city"]
+    direction TB
+    c0["郡"] --> c1["市区町村"] --> c2["政令市区"]
   end
-  block:bmz:12
-    columns 12
-    lmz["machiaza"]:2 space:2 m1["大字・町"]:4 space:4
+  subgraph lmz["machiaza"]
+    m1["大字・町"]
   end
-  block:bmzd:12
-    columns 12
-    lmzd["machiaza_detail"]:2 space d1["丁目"]:3 space:2 d2["小字"]:3 space
+  subgraph lmzd["machiaza_detail"]
+    direction TB
+    d1["丁目"] ~~~ d2["小字"]
   end
-  block:brb:6
-    columns 6
-    lrb["rsdtdsp_blk"]:2 b1["街区符号"]:2 space:2
+  subgraph lblk["rsdtdsp_blk"]
+    b1["街区符号"]
   end
-  block:bpc:6
-    columns 6
-    space:2 g1["地番"]:2 lpc["parcel"]:2
+  subgraph lrsdt["rsdtdsp_rsdt"]
+    r1["住居番号"]
   end
-  block:brd:6
-    columns 6
-    lrd["rsdtdsp_rsdt"]:2 r1["住居番号"]:2 space:2
+  subgraph lprc["parcel"]
+    g1["地番"]
   end
-  space:6
-  space:4 bld["建物名等（方書）"]:4 space:4
+  bld["建物名等（方書）"]
 
   p1 --> c0
   p1 --> c1
-  c0 --> c1
-  c1 --> c2
   c1 --> m1
   c2 --> m1
-  c1 --> d2
-  c2 --> d2
-  c1 --> g1
   m1 --> d1
   m1 --> d2
   m1 --> b1
   m1 --> g1
   d1 --> b1
   d1 --> g1
-  d2 --> b1
   d2 --> g1
   b1 --> r1
+
+  c1 --> d2
+  c2 --> d2
+  c1 --> g1
+  d2 --> b1
+
   r1 --> bld
   g1 --> bld
 
-  classDef lbl fill:none,stroke:none
-  class lpref,lcity,lmz,lmzd,lrb,lrd,lpc lbl
+  classDef lvl fill:none,stroke:#999,stroke-dasharray: 3 3
+  class lpref,lcity,lmz,lmzd,lblk,lrsdt,lprc lvl
+  classDef out stroke-dasharray: 5 5
+  class bld out
 ```
 
 - 矢印は照合が進む順序を表します。入力がそこで尽きた状態が、その住所の `match_level` になります。
-- 大字・町を持たない市区町村や、大字・町のない小字があるため、`machiaza` を経ずに `machiaza_detail` や `parcel` に至る住所があります。
-- 街区符号だけがあり住居番号を持たない町字では、`rsdtdsp_blk` が最も詳細なレベルになります。
 - 建物名等（方書）はABRの照合対象ではなく、`unmatched_address` に残ります。
 
 ## スコア

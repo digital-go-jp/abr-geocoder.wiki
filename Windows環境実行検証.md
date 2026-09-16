@@ -1,4 +1,4 @@
-# Windows実行検証
+# Windows環境実行検証
 
 Docker を使わずに Windows で abrg.exe をビルドし、CLI と API サーバーとして動くかを確かめる。アプリが abrg.exe を子プロセスとして起動し、localhost の API を呼ぶ構成を対象とする。
 

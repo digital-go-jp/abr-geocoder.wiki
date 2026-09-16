@@ -57,8 +57,8 @@ abrg は DuckDB のキャッシュファイルを読む。
 
 キャッシュのパスは、次のうち最初に指定されているものに決まる。決まったパスにファイルが無いとエラーで終了し、次の候補には移らない。
 
-1. `serve` の `-c` フラグ
-2. 環境変数 `CACHE_PATH`
+1. `--cache` フラグ
+2. 環境変数 `ABRG_CACHE_PATH`
 3. `%USERPROFILE%\.abrg\cache\abrg.duckdb`
 
 ## CLI での照合
@@ -67,7 +67,7 @@ abrg は DuckDB のキャッシュファイルを読む。
 
 ```powershell
 [IO.File]::WriteAllText("$PWD\input.txt", "東京都千代田区紀尾井町1番3号`r`n東京都新宿区西新宿二丁目8番1号`r`n")
-$env:CACHE_PATH = "$PWD\quickstart\tokyo_basic.duckdb"
+$env:ABRG_CACHE_PATH = "$PWD\quickstart\tokyo_basic.duckdb"
 abrg\abrg.exe match -q -i input.txt -o output.jsonl
 ```
 
@@ -76,9 +76,9 @@ abrg\abrg.exe match -q -i input.txt -o output.jsonl
 ### PowerShell から起動する
 
 ```powershell
-$env:CACHE_PATH = "$PWD\quickstart\tokyo_basic.duckdb"
+$env:ABRG_CACHE_PATH = "$PWD\quickstart\tokyo_basic.duckdb"
 $env:ABRG_HTTP_HOST = "127.0.0.1"
-$env:PORT = "3000"
+$env:ABRG_HTTP_PORT = "3000"
 abrg\abrg.exe serve
 ```
 
@@ -104,9 +104,9 @@ const abrg = spawn("C:\\app\\bin\\abrg.exe", ["serve"], {
   stdio: ["ignore", "ignore", "pipe"],
   env: {
     ...process.env,
-    CACHE_PATH: "C:\\app\\data\\abrg.duckdb",
+    ABRG_CACHE_PATH: "C:\\app\\data\\abrg.duckdb",
     ABRG_HTTP_HOST: "127.0.0.1",
-    PORT: String(port),
+    ABRG_HTTP_PORT: String(port),
   },
 });
 abrg.stderr.on("data", (chunk) => process.stderr.write(chunk));
